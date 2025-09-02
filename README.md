@@ -1,9 +1,5 @@
 # dataflow-python-ci-cd
 
-The Medium article for this use case :
-
-https://medium.com/@mazlum.tosun/ci-cd-for-dataflow-java-with-flex-templates-and-cloud-build-e3c584b8e564
-
 
 ## To launch the job locally :
 
